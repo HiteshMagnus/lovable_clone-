@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: LOVABLE-CLONE
+    description: this is application
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/testdb
+    username: magnushit
+    password: Subway2310$
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+        # dialect not required anymore
+
+
+
+
+jwt:
+  secret-key: agfsgfghsfhgwwsfgh2334fg4ehsgfsfgssfsghsfaghsfagh
+
