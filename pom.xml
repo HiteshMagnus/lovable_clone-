@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.codingshuttle.projects</groupId>
 	<artifactId>lovable-clone</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.2-SNAPSHOT</version>
 	<name>lovable-clone</name>
 	<description>Lovable Clone in Spring Boot 0 To 100 Course</description>
 	<url/>
